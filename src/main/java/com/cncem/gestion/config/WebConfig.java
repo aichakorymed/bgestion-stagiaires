@@ -19,7 +19,8 @@ public class WebConfig implements WebMvcConfigurer {
         String absolutePath = Paths.get(uploadDir).toAbsolutePath().toString();
 
         registry.addResourceHandler("/uploads/**")
-                .addResourceLocations("file:" + absolutePath + "/");
+                .addResourceLocations("file:uploads/");
+
     }
 
     // ✅ Autoriser les requêtes depuis Angular

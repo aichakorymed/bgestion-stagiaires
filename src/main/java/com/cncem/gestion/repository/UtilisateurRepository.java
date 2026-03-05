@@ -1,7 +1,8 @@
+// ===== UtilisateurRepository.java =====
 package com.cncem.gestion.repository;
 
-import com.cncem.gestion.entity.RoleUtilisateur;
 import com.cncem.gestion.entity.Utilisateur;
+import com.cncem.gestion.entity.RoleUtilisateur;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
@@ -15,4 +16,3 @@ public interface UtilisateurRepository extends JpaRepository<Utilisateur, Intege
     List<Utilisateur> findByRole(RoleUtilisateur role);
     List<Utilisateur> findByActif(Boolean actif);
 }
-
